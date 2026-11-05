@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-11-05",
+    "source": "Cursor",
+    "source_url": "https://cursor.com/changelog",
+    "headline": "#How it works",
+    "summary": "To get started, kick off acloud agentand tell it explicitly that you want to build an app."
+  },
+  {
+    "date": "2026-11-05",
+    "source": "Cursor",
+    "source_url": "https://cursor.com/changelog",
+    "headline": "#Controls and guardrails",
+    "summary": "When you publish an app, Cursor will run deterministic and agentic security checks to catch common issues, like secrets written in app files or exposed credentials. If a check fails, the agent tells you what it needs to fix. Nothing goes live until the checks pass and you explicitly publish the app."
+  },
+  {
+    "date": "2026-11-05",
+    "source": "Cursor",
+    "source_url": "https://cursor.com/changelog",
+    "headline": "#Share with your team",
+    "summary": "Once the checks pass, Cursor deploys the app to the URL you chose. You can then share your app with specific people, groups, or your entire team, all behind Cursor sign-in. On individual plans, you can also share apps publicly."
+  },
+  {
     "date": "2026-10-26",
     "source": "Cursor",
     "source_url": "https://cursor.com/changelog",
@@ -187,26 +208,5 @@
     "source_url": "https://cursor.com/changelog",
     "headline": "#Origin Repos",
     "summary": "The newCodebasetab is home for Origin repos."
-  },
-  {
-    "date": "2026-08-18",
-    "source": "Cursor",
-    "source_url": "https://cursor.com/changelog",
-    "headline": "#Bring your GitHub repos",
-    "summary": "Your GitHub repos can sit alongside the ones Cursor hosts. Connect GitHub to Cursor, pick your org, and you'll see the repos you can sync. Select one and Cursor pulls it in. You choose what gets synced and can disconnect a repo at any time. Anyone with read or write access to a synced repo can view it in Cursor too."
-  },
-  {
-    "date": "2026-08-18",
-    "source": "Cursor",
-    "source_url": "https://cursor.com/changelog",
-    "headline": "#Pull requests",
-    "summary": "Every repo has pull requests. Open one to see the timeline, commits, checks, and files changed. Review the diff, leave comments, and merge."
-  },
-  {
-    "date": "2026-08-14",
-    "source": "Cursor",
-    "source_url": "https://cursor.com/changelog",
-    "headline": "#Faster starts",
-    "summary": "Cursor runs a new build of your environment regularly. When a build succeeds, it becomes the environment future agents start from. Cursor keeps warm copies ready so the next agent does not wait. Internally, our environments now boot 10x faster, with 3x faster time to first token."
   }
 ]
