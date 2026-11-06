@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-11-06",
+    "source": "Cursor",
+    "source_url": "https://cursor.com/changelog",
+    "headline": "#Start a call",
+    "summary": "When the agent is idle and the chat input is empty, click the waveform button labeledStart voice chat. It sits where Send usually is, next to the microphone button for dictation."
+  },
+  {
+    "date": "2026-11-06",
+    "source": "Cursor",
+    "source_url": "https://cursor.com/changelog",
+    "headline": "#Talk while the agent works",
+    "summary": "The voice agent listens, replies, and hands coding work to the agent in your chat. While that agent runs, you can keep the conversation going. Ask what changed in a diff, check on a run, search earlier messages and calls with this agent, or switch between workers in a Project that has them."
+  },
+  {
+    "date": "2026-11-06",
+    "source": "Cursor",
+    "source_url": "https://cursor.com/changelog",
+    "headline": "#Powered by Grok Voice",
+    "summary": "Voice chat runs on Grok Voice. Pick from many voices in Voice settings, including Ara, Eve, Leo, Rex, and Sal. With Privacy Mode on, voice chat runs with zero data retention."
+  },
+  {
     "date": "2026-11-05",
     "source": "Cursor",
     "source_url": "https://cursor.com/changelog",
@@ -187,26 +208,5 @@
     "source_url": "https://cursor.com/changelog",
     "headline": "#Subscriptions",
     "summary": "Cursor can now monitor your PRs, watch a Slack thread, or run scheduled tasks. Cursor Agent subscribes to an event source (a thread or conversation) and wakes when something happens. Subscriptions are available for cloud agents only, for now."
-  },
-  {
-    "date": "2026-08-20",
-    "source": "Cursor",
-    "source_url": "https://cursor.com/changelog",
-    "headline": "#Custom modes",
-    "summary": "Use any skill as a Custom Mode: a skill that stays pinned in the chat. Custom modes keep agents focused on a skill - you can think about it like \"always on\" skills."
-  },
-  {
-    "date": "2026-08-20",
-    "source": "Cursor",
-    "source_url": "https://cursor.com/changelog",
-    "headline": "#Subagents on their own machines",
-    "summary": "Subagents can now run on their own virtual machines. Each gets an isolated copy of the project with clean context in its own cloud environment."
-  },
-  {
-    "date": "2026-08-18",
-    "source": "Cursor",
-    "source_url": "https://cursor.com/changelog",
-    "headline": "#Origin Repos",
-    "summary": "The newCodebasetab is home for Origin repos."
   }
 ]
