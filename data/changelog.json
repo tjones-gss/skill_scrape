@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-08",
+    "source": "Cursor",
+    "source_url": "https://cursor.com/changelog",
+    "headline": "#Faster, cleaner collaboration",
+    "summary": "Working with Grok Build in Slack and other shared surfaces is now purpose-built for multiplayer collaboration."
+  },
+  {
+    "date": "2026-12-08",
+    "source": "Cursor",
+    "source_url": "https://cursor.com/changelog",
+    "headline": "#Running as team-owned service accounts",
+    "summary": "Agents started on shared surfaces run under a team-owned service account rather than the creator's account, so personal secrets, files, and other resources never attach onto the cloud agent VM. This allows for safe, secure multiplayer steering by default."
+  },
+  {
+    "date": "2026-12-08",
+    "source": "Cursor",
+    "source_url": "https://cursor.com/changelog",
+    "headline": "#Per-user auth, attribution, and billing",
+    "summary": "Agents run as the teammate who is steering their work, not the person who initially started the agent. Agents use the steering individual's auth, route approval prompts privately to them, open pull requests and credit commits under their name, and bill usage to them. Teammates can view or steer an agent only if they belong to the same Cursor team and have their own access to its repository."
+  },
+  {
     "date": "2026-11-06",
     "source": "Cursor",
     "source_url": "https://cursor.com/changelog",
@@ -187,26 +208,5 @@
     "source_url": "https://docs.anthropic.com/en/docs/claude-code/changelog",
     "headline": "Documentation Index",
     "summary": "Fetch the complete documentation index at: /docs/llms.txt"
-  },
-  {
-    "date": "2026-08-21",
-    "source": "Claude Code",
-    "source_url": "https://docs.anthropic.com/en/docs/claude-code/changelog",
-    "headline": "Getting started",
-    "summary": "Overview Quickstart Changelog"
-  },
-  {
-    "date": "2026-08-21",
-    "source": "Claude Code",
-    "source_url": "https://docs.anthropic.com/en/docs/claude-code/changelog",
-    "headline": "Core concepts",
-    "summary": "How Claude Code works Extend Claude Code Explore the .claude directory Explore the context window Prompt caching"
-  },
-  {
-    "date": "2026-08-20",
-    "source": "Cursor",
-    "source_url": "https://cursor.com/changelog",
-    "headline": "#Subscriptions",
-    "summary": "Cursor can now monitor your PRs, watch a Slack thread, or run scheduled tasks. Cursor Agent subscribes to an event source (a thread or conversation) and wakes when something happens. Subscriptions are available for cloud agents only, for now."
   }
 ]
